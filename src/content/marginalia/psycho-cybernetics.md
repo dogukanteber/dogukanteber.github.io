@@ -1,7 +1,7 @@
 ---
 title: Psycho-Cybernetics
 author: Maxwell Maltz
-description: You act like the person you think you are. Change that picture, rehearse it, and treat mistakes as course corrections.
+description: You can't outperform the picture you hold of yourself. Change it first, rehearse it, and treat mistakes as course corrections.
 date: 2026-11-30
 ---
 
